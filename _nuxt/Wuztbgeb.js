@@ -1,0 +1,1 @@
+import{d as s,aQ as c,aa as r,o as _,i,w as u,f as l,aE as p}from"./CavN5MIv.js";import{B as f}from"./Dj0vhaKk.js";const C=s({__name:"BackIcon",setup(m){const t=c(),o=r();function e(){t.onClick||o.back()}return(n,k)=>{const a=p;return _(),i(f,{title:n.$t("back"),onClick:e},{default:u(()=>[l(a)]),_:1},8,["title"])}}});export{C as _};
